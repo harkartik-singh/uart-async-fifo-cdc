@@ -1,0 +1,31 @@
+# Vivado
+*.jou
+*.log
+*.str
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.xpr
+reports/
+
+# Quartus
+db/
+incremental_db/
+output_files/
+*.qws
+*.rpt
+*.summary
+
+# Simulators
+work/
+transcript
+*.wlf
+*.vcd
+*.ucdb
+
+# OS
+.DS_Store
+Thumbs.db
